@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+*.sqlite
+*.sqlite-*
+
+# AI Studio artifacts
+.aistudio/
+public/assets/aistudio/
+
+# Verification screenshots
+verification_*.png
